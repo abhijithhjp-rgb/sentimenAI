@@ -5,7 +5,7 @@ class ApiConfig {
   // The default is for the Android emulator.
   static const String baseUrl = String.fromEnvironment(
     'API_BASE_URL',
-    defaultValue: 'http://192.168.156.65:8001',
+    defaultValue: 'http://192.168.125.65:7860',
   );
 
   static const String analyzeEndpoint = '/api/analyze';
